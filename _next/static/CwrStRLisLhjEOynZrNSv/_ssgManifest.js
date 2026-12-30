@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fareas\u002F[slug]","\u002Fdashboard\u002Fleads\u002F[id]","\u002Fdashboard\u002Ftasks\u002F[id]","\u002Fdemos\u002F[concept]\u002F[[...path]]","\u002Fresources\u002F[slug]","\u002Fservices\u002F[slug]","\u002Fwork\u002F[slug]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
