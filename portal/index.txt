@@ -1,0 +1,20 @@
+1:"$Sreact.fragment"
+2:I[9766,[],""]
+3:I[8924,[],""]
+4:I[2619,["2619","static/chunks/2619-3c9e02e22d10480a.js","5993","static/chunks/app/portal/page-fc70f4096509c848.js"],""]
+6:I[4431,[],"OutletBoundary"]
+8:I[5278,[],"AsyncMetadataOutlet"]
+a:I[4431,[],"ViewportBoundary"]
+c:I[4431,[],"MetadataBoundary"]
+d:"$Sreact.suspense"
+f:I[7150,[],""]
+:HL["/cobalt-coast-preview/_next/static/media/636a5ac981f94f8b-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/cobalt-coast-preview/_next/static/css/bb9e805d45761066.css","style"]
+0:{"P":null,"b":"QzZSh5fbUbzGV8unqg4sT","p":"/cobalt-coast-preview","c":["","portal",""],"i":false,"f":[[["",{"children":["portal",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/cobalt-coast-preview/_next/static/css/bb9e805d45761066.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"className":"__variable_05407f","children":[["$","meta",null,{"name":"robots","content":"noindex,nofollow"}],["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"ProfessionalService\",\"name\":\"Cobalt Coast Digital\",\"description\":\"Palm Harbor web design, local SEO and website care for Tampa Bay service businesses. Help customers find, trust and contact you.\",\"areaServed\":[\"Palm Harbor\",\"Pinellas County\",\"Tampa Bay\"],\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Palm Harbor\",\"addressRegion\":\"FL\",\"addressCountry\":\"US\"}}"}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"section","children":["$","div",null,{"className":"wrap","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"children":"That address is not on this site."}],["$","$L4",null,{"href":"/","children":"Go home"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]]}],{"children":["portal",["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L5",null,["$","$L6",null,{"children":["$L7",["$","$L8",null,{"promise":"$@9"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$La",null,{"children":"$Lb"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$Lc",null,{"children":["$","div",null,{"hidden":true,"children":["$","$d",null,{"fallback":null,"children":"$Le"}]}]}]]}],false]],"m":"$undefined","G":["$f",[]],"s":false,"S":true}
+10:I[9052,["2619","static/chunks/2619-3c9e02e22d10480a.js","5993","static/chunks/app/portal/page-fc70f4096509c848.js"],"PreviewPortal"]
+5:["$","$L10",null,{}]
+b:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+7:null
+11:I[622,[],"IconMark"]
+9:{"metadata":[["$","title","0",{"children":"Client portal | Cobalt Coast Digital"}],["$","meta","1",{"name":"description","content":"Palm Harbor web design, local SEO and website care for Tampa Bay service businesses. Help customers find, trust and contact you."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/cobalt-coast-preview/favicon.svg"}],["$","$L11","4",{}]],"error":null,"digest":"$undefined"}
+e:"$9:metadata"
