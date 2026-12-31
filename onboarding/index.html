@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0b1725">
+<title>Website onboarding | Cobalt Coast Digital</title>
+<style>
+:root{color-scheme:light;--ink:#132b42;--muted:#52667a;--blue:#205fc0;--line:#dce5ef;--bg:#f3f6fa;--white:#fff;--green:#16734c}
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--blue);text-underline-offset:3px}button,input{font:inherit}button,a,input,summary{ -webkit-tap-highlight-color:transparent}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #377ddc;outline-offset:4px}button{cursor:pointer}
+.shell{width:min(1100px,calc(100% - 48px));margin:auto}.mast{background:#091729;border-bottom:1px solid #ffffff14;color:white}.mast .shell{display:flex;justify-content:space-between;align-items:center;min-height:72px;gap:16px}.brand{color:white;text-decoration:none;font-size:17px;font-weight:650;letter-spacing:-.035em}.brand span{color:#83abec}.mast small{color:#b8c9dc;font-size:13px}
+.hero{position:relative;overflow:hidden;background:linear-gradient(118deg,#0c1b30 12%,#122d49 72%,#183c62);color:white;padding:62px 0 83px}.hero:before{content:"";position:absolute;inset:-60% -15%;background:radial-gradient(ellipse at 72% 60%,#317ce338,transparent 44%);animation:coast 14s ease-in-out infinite alternate;pointer-events:none}@keyframes coast{to{transform:translate(-8%,9%) scale(1.17)}}.hero .shell{position:relative}.eyebrow{color:#a8c8ff;font-size:13px;font-weight:650;letter-spacing:.045em;margin:0 0 12px}.hero h1{font-size:clamp(32px,5vw,54px);line-height:1.08;letter-spacing:-.045em;max-width:700px;margin:0 0 16px;font-weight:675}.hero p:last-child{color:#d0dfed;max-width:610px;margin:0;font-size:17px}
+main.shell{position:relative;margin-top:-34px;margin-bottom:56px;display:grid;grid-template-columns:minmax(0,1fr) 285px;gap:24px;align-items:start}.steps{min-width:0;display:grid;gap:16px}.card{background:white;border:1px solid var(--line);border-radius:18px;box-shadow:0 7px 28px #122c4810;padding:26px}.step-head{display:flex;align-items:flex-start;gap:12px;margin-bottom:14px}.num{display:grid;place-items:center;flex:none;width:34px;height:34px;border-radius:11px;background:#eaf1fc;color:#245ca6;font-weight:700;font-size:14px}.step-head h2{font-size:21px;letter-spacing:-.023em;line-height:1.3;margin:2px 0 3px}.step-head p{margin:0;color:var(--muted);font-size:14px}.card p{margin:10px 0}.card ol{padding-left:23px;margin:13px 0}.card li+li{margin-top:8px}.primary{display:inline-flex;align-items:center;justify-content:center;color:white;background:#205bb0;padding:10px 16px;min-height:46px;border:0;border-radius:9px;text-decoration:none;font-weight:650;transition:background .2s,transform .2s}.primary:hover{background:#17488d;transform:translateY(-1px)}.button-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:16px 0}.subtle{font-size:14px}.note{background:#f2f6fc;border-left:3px solid #5683c4;padding:12px 14px;border-radius:0 9px 9px 0;color:#334f70;font-size:14px;margin:14px 0}.check{display:flex;align-items:flex-start;gap:10px;border-top:1px solid var(--line);padding-top:15px;margin-top:19px;font-weight:600;font-size:14px;cursor:pointer}.check input{width:20px;height:20px;accent-color:#2261b8;margin:2px 0 0;flex:none}.check:has(input:checked){color:var(--green)}
+.invite{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;border:1px dashed #a9bfdf;background:#f7faff;border-radius:10px;padding:12px 14px;margin:14px 0}.invite strong{overflow-wrap:anywhere}.secondary{color:var(--ink);background:white;border:1px solid #c7d5e6;border-radius:8px;padding:7px 13px;font-weight:600;font-size:14px}.secondary:hover{background:#edf3fb}.choices{display:grid;gap:8px;margin:14px 0;padding:0;border:0}.choices legend{font-weight:650;margin-bottom:6px}.choice{display:flex;align-items:center;gap:10px;border:1px solid var(--line);padding:10px 12px;border-radius:9px;cursor:pointer;font-size:15px}.choice:has(input:checked){background:#eff5ff;border-color:#7199d6}.choice input{accent-color:#205fc0;width:17px;height:17px;flex:none}.domain-panel{border-left:2px solid #ccdaed;padding:1px 0 1px 14px;margin:14px 0}.domain-panel h3{font-size:16px;margin:0 0 6px}details{border-bottom:1px solid var(--line);padding:11px 0}summary{cursor:pointer;font-weight:600}details:last-child{border-bottom:0}.side{position:sticky;top:20px;display:grid;gap:16px}.side .card{padding:22px}.side h2{font-size:17px;letter-spacing:-.02em;margin:0 0 10px}.side p,.side li{font-size:14px;color:var(--muted)}.side ul{padding-left:18px;margin-bottom:0}.progress-label{display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:600;margin-bottom:8px}.progress-track{border-radius:20px;height:8px;background:#e6edf6;overflow:hidden}.progress-fill{background:linear-gradient(90deg,#285fbd,#5e9beb);height:100%;width:0;transition:width .3s ease;border-radius:20px}.side .secondary{margin-top:12px}.status{font-size:13px;color:var(--green);min-height:20px;margin:8px 0 0}.fine{font-size:13px!important;color:var(--muted)}footer{border-top:1px solid var(--line);padding:23px 0;color:var(--muted);font-size:13px}footer .shell{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}[hidden]{display:none!important}
+@media(max-width:800px){main.shell{grid-template-columns:1fr}.side{position:static;grid-row:1;grid-template-columns:1fr 1fr}.hero{padding:46px 0 65px}}
+@media(max-width:520px){.shell{width:calc(100% - 28px)}.mast .shell{min-height:62px}.mast small{font-size:11px}.brand{font-size:15px}.side{grid-template-columns:1fr}.side .ownership,.side .help{display:none}.card{padding:19px;border-radius:14px}.hero p:last-child{font-size:15px}.hero h1{font-size:34px}.step-head h2{font-size:19px}.primary{width:100%}.button-row{justify-content:center}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{.hero{color:#000;background:white;padding:20px 0}.hero p:last-child,.eyebrow{color:#333}.mast{background:white;color:#000}.brand,.mast small{color:#000}.brand span{color:#000}main.shell{display:block;margin-top:0}.side{position:static}.card{box-shadow:none;break-inside:avoid;margin-bottom:12px}.secondary,.progress-track{display:none}}
+ .search-area{border:1px solid var(--line);padding:17px;border-radius:12px;background:#f8fafd;margin:15px 0}.search-area h3{margin:0;font-size:18px}.field-label{display:block;font-size:14px;font-weight:650;margin:12px 0 5px}.search-row{display:flex;gap:8px}.search-row input,.price{width:100%;min-width:0;border:1px solid #bbcbe0;border-radius:8px;padding:10px 11px;color:var(--ink);background:white}.search-row button{white-space:nowrap}.compare-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}.provider{border:1px solid var(--line);background:white;padding:12px;border-radius:10px;min-width:0}.provider h4{margin:0 0 10px;font-size:16px}.provider .primary{font-size:13px;min-height:40px;padding:7px 8px;width:100%}.provider label{display:block;font-size:12px;font-weight:600;margin-top:10px;color:var(--muted)}.price{font-size:14px;margin-top:4px}.provider output{display:block;margin-top:9px}.guide{margin:16px 0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#f7f9fc}.guide img{display:block;width:100%;height:auto;max-height:380px;object-fit:contain;background:white}.guide figcaption{padding:9px 12px;font-size:12px;color:var(--muted)}.visual-steps{display:flex;flex-wrap:wrap;gap:8px;align-items:center;border-radius:10px;background:#f0f5fb;padding:12px;margin:14px 0;font-size:13px}.visual-steps span{border:1px solid #d1dfee;background:white;border-radius:7px;padding:6px 9px;font-weight:650}.visual-steps b{color:#7a93b2}@media(max-width:600px){.compare-grid{grid-template-columns:1fr}.search-row{flex-direction:column}.search-row .primary{width:100%}.provider{display:grid;grid-template-columns:1fr 1fr;gap:7px}.provider h4,.provider .primary,.provider output{grid-column:1/-1}.provider label{margin:0}.search-area{padding:12px}}
+</style>
+</head>
+<body>
+<header class="mast"><div class="shell"><a class="brand" href="https://cobaltcoastdigital.com/">Cobalt Coast <span>Digital</span></a><small>Client onboarding</small></div></header>
+<section class="hero"><div class="shell"><p class="eyebrow">Website setup</p><h1>Let’s get your website online.</h1><p>Choose your website address, set up hosting, and grant us access. We’ll handle the technical work while you keep ownership of your website and domain.</p></div></section>
+<main class="shell">
+<div class="steps">
+<section class="card" aria-labelledby="step1">
+<div class="step-head"><span class="num" aria-hidden="true">01</span><div><h2 id="step1">Get your domain ready</h2><p>Start with the web address for your business.</p></div></div>
+<fieldset class="choices"><legend>Do you already have a domain?</legend>
+<label class="choice"><input type="radio" name="ownership" value="existing"> Yes, I already own a domain.</label>
+<label class="choice"><input type="radio" name="ownership" value="new"> No, I need to buy one.</label>
+<label class="choice"><input type="radio" name="ownership" value="unsure"> I'm not sure.</label>
+</fieldset>
+<div data-ownership="existing"><p>Great! Keep it registered in your existing account. Select your provider below to find the access instructions.</p></div>
+<div data-ownership="unsure"><p>Look up your current domain using <a href="https://lookup.icann.org/en" target="_blank" rel="noopener noreferrer">ICANN's free lookup</a> and check the Registrar field. If you still aren't sure, reply to our email. You do not need to purchase another domain.</p></div>
+<div data-ownership="new" class="search-area">
+<h3>Find your domain</h3><p>Enter the website address you'd like. Check its current availability and price directly with the three registrars below before buying.</p>
+<form id="domain-search"><label for="domain-name" class="field-label">Desired domain</label><div class="search-row"><input id="domain-name" name="domain" type="text" placeholder="yourbusiness.com" autocomplete="off" autocapitalize="none" spellcheck="false" required maxlength="253"><button type="submit" class="primary">Search domain</button></div></form>
+<p class="fine" id="domain-error" role="status"></p>
+<div id="registrar-results" hidden><p><strong id="searched-domain"></strong> <button class="secondary" id="copy-domain" type="button">Copy domain</button></p>
+<div class="compare-grid">
+<div class="provider"><h4>GoDaddy</h4><a class="primary" id="gd-search" href="https://www.godaddy.com/domains" target="_blank" rel="noopener noreferrer">Check price ↗</a><label>First year ($)<input type="number" class="price" data-price="gd-first" min="0" max="999999" step=".01" inputmode="decimal" placeholder="—"></label><label>Annual renewal ($)<input type="number" class="price" data-price="gd-renew" min="0" max="999999" step=".01" inputmode="decimal" placeholder="—"></label><output data-total="gd" class="fine"></output></div>
+<div class="provider"><h4>Namecheap</h4><a class="primary" id="nc-search" href="https://www.namecheap.com/domains/" target="_blank" rel="noopener noreferrer">Check price ↗</a><label>First year ($)<input type="number" class="price" data-price="nc-first" min="0" max="999999" step=".01" inputmode="decimal" placeholder="—"></label><label>Annual renewal ($)<input type="number" class="price" data-price="nc-renew" min="0" max="999999" step=".01" inputmode="decimal" placeholder="—"></label><output data-total="nc" class="fine"></output></div>
+<div class="provider"><h4>Squarespace</h4><a class="primary" id="sq-search" href="https://domains.squarespace.com/" target="_blank" rel="noopener noreferrer">Check price ↗</a><label>First year ($)<input type="number" class="price" data-price="sq-first" min="0" max="999999" step=".01" inputmode="decimal" placeholder="—"></label><label>Annual renewal ($)<input type="number" class="price" data-price="sq-renew" min="0" max="999999" step=".01" inputmode="decimal" placeholder="—"></label><output data-total="sq" class="fine"></output></div>
+</div><p id="best-price" class="status" role="status"></p><p class="fine">Prices and availability are shown on the official registrar sites, not fetched by this page. If a search does not prefill, paste your domain. Enter prices here only if you want a side-by-side comparison. Compare the same domain, currency, registration period, mandatory fees and renewal terms.</p></div>
+<div class="note">Buy only the domain, in your own name and account. Skip optional hosting, website builders, email bundles and security add-ons unless we have discussed them. Enable automatic renewal if appropriate, verify your registration email, and retain access to your payment method. Once purchased, select your registrar below.</div></div>
+<div id="provider-section">
+<fieldset class="choices"><legend>Where is your domain registered?</legend>
+<label class="choice"><input type="radio" name="domain" value="godaddy"> GoDaddy</label>
+<label class="choice"><input type="radio" name="domain" value="namecheap"> Namecheap</label>
+<label class="choice"><input type="radio" name="domain" value="squarespace"> Squarespace / former Google Domains</label>
+<label class="choice"><input type="radio" name="domain" value="cloudflare"> Cloudflare Registrar</label>
+<label class="choice"><input type="radio" name="domain" value="wix"> Wix</label>
+<label class="choice"><input type="radio" name="domain" value="other"> Another provider / not sure</label></fieldset>
+<div class="domain-panel" data-domain="godaddy"><h3>Grant GoDaddy access</h3><ol><li>Open GoDaddy's Delegate Access page.</li><li>Under people with access to your account, choose <strong>Invite to Access</strong>.</li><li>Enter Cobalt Coast Digital and <strong>collin@cobaltcoastdigital.com</strong>.</li><li>Choose <strong>Domains Only</strong>. Limit management to the relevant domain through folder permissions if possible; do not grant purchase or transfer rights.</li><li>Send the invitation.</li></ol><div class="button-row"><a class="primary" href="https://account.godaddy.com/access" target="_blank" rel="noopener noreferrer">Open GoDaddy ↗</a><a class="subtle" href="https://www.godaddy.com/help/invite-a-delegate-to-access-my-godaddy-account-12376" target="_blank" rel="noopener noreferrer">Official guide with screenshots</a></div></div>
+<div class="domain-panel" data-domain="namecheap"><h3>Grant Namecheap access</h3><ol><li>Sign in to Namecheap and open <strong>Domain List</strong>.</li><li>Choose <strong>Manage</strong> next to the correct domain.</li><li>Open <strong>Sharing &amp; Transfer</strong>, then find <strong>Share Access</strong>.</li><li>Enter our Namecheap account email or username from the onboarding email and add the manager.</li><li>Grant only the DNS and nameserver settings we ask for. Confirm using your own password on Namecheap's website (never send it to us).</li></ol><div class="button-row"><a class="primary" href="https://ap.www.namecheap.com/" target="_blank" rel="noopener noreferrer">Open Namecheap ↗</a><a class="subtle" href="https://www.namecheap.com/support/knowledgebase/article.aspx/192/46/how-do-i-share-access-to-my-domain-with-other-users/" target="_blank" rel="noopener noreferrer">Official guide with screenshots</a></div></div>
+<div class="domain-panel" data-domain="squarespace"><h3>Grant Squarespace domain access</h3><p>Most former Google Domains are now managed through Squarespace. Sign in with the email or Google login used for your domain. Google Cloud Domains is a separate service; contact us if that applies.</p><ol><li>Open the domains dashboard and select your domain.</li><li>Open <strong>Permissions</strong> and choose <strong>Invite domain manager</strong>.</li><li>Enter our name and email, then send the invitation.</li></ol><p class="fine">The domain-manager role can also initiate a transfer; we won't transfer it without approval. If the domain shares permissions with a Squarespace site, contact us before assigning broader website roles.</p><div class="button-row"><a class="primary" href="https://account.squarespace.com/domains" target="_blank" rel="noopener noreferrer">Open Squarespace ↗</a><a class="subtle" href="https://support.squarespace.com/hc/en-us/articles/25974568684557-Add-or-remove-domain-managers" target="_blank" rel="noopener noreferrer">Official access guide</a></div></div>
+<div class="domain-panel" data-domain="cloudflare"><h3>Cloudflare Registrar</h3><p>You won't need a separate registrar invitation if your domain already belongs to the Cloudflare account we will use. Continue to Step 2, sign into that same account, then grant the requested domain and hosting permissions in Step 3. Do not transfer the domain between accounts.</p></div>
+<div class="domain-panel" data-domain="wix"><h3>Grant Wix access, if needed</h3><p>Open your site's dashboard, select <strong>Roles &amp; Permissions → Invite Collaborators</strong>, and enter <strong>collin@cobaltcoastdigital.com</strong>. Before selecting a role, reply to us so we can check which domain or DNS permissions are available. Do not grant co-owner access by default. If Wix does not allow delegated DNS editing, we'll supply the exact owner-side changes.</p><div class="button-row"><a class="primary" href="https://manage.wix.com/" target="_blank" rel="noopener noreferrer">Open Wix ↗</a><a class="subtle" href="https://support.wix.com/en/article/inviting-people-to-contribute-to-your-site" target="_blank" rel="noopener noreferrer">Official access guide</a></div></div>
+<div class="domain-panel" data-domain="other"><h3>Another registrar, or not sure?</h3><p>Reply with your domain and provider (Hostinger, IONOS, Bluehost, Hover, Google Cloud Domains, etc.). We'll give you the provider-specific access instructions or the exact changes to make yourself if delegation isn't supported. Never send login credentials.</p><a href="https://lookup.icann.org/en" target="_blank" rel="noopener noreferrer">Find your domain registrar ↗</a></div>
+</div>
+<div class="note">Do not transfer domains, change nameservers, remove DNS records or cancel existing hosting on your own. We'll coordinate any necessary changes and protect your existing website and email.</div>
+<label class="check"><input type="checkbox" data-step="domain"> I've secured my domain and sent access (or agreed the next step with Cobalt Coast).</label>
+</section>
+<section class="card" aria-labelledby="step2">
+<div class="step-head"><span class="num" aria-hidden="true">02</span><div><h2 id="step2">Set up your hosting account</h2><p>Cloudflare · Free account</p></div></div>
+<p>Cloudflare is where your website can be hosted. Use a business email address you control so the account always belongs to you.</p>
+<ol><li>Open Cloudflare and create an account, or sign in if you already have one.</li><li>Verify your email and enable two-factor authentication in your profile.</li><li>If you already have your domain in Cloudflare, stay in that account. If you use Cloudflare for unrelated businesses, ask us whether a new dedicated account is appropriate. Stay on the Free plan if prompted. Do not purchase a domain or change any website settings yet.</li></ol>
+<div class="button-row"><a class="primary" href="https://dash.cloudflare.com/sign-up" target="_blank" rel="noopener noreferrer">Create a Cloudflare account ↗</a><a class="subtle" href="https://dash.cloudflare.com/login" target="_blank" rel="noopener noreferrer">Already have an account?</a></div>
+<p class="subtle"><a href="https://developers.cloudflare.com/fundamentals/account/create-account/" target="_blank" rel="noopener noreferrer">Official signup instructions</a> · <a href="https://developers.cloudflare.com/fundamentals/user-profiles/2fa/" target="_blank" rel="noopener noreferrer">How to enable two-factor authentication</a></p>
+<div class="visual-steps" aria-label="Signup overview"><span>Sign up</span><b aria-hidden="true">→</b><span>Verify email</span><b aria-hidden="true">→</b><span>Secure account</span></div>
+<label class="check"><input type="checkbox" data-step="hosting"> My Cloudflare account is ready.</label>
+</section>
+<section class="card" aria-labelledby="step3">
+<div class="step-head"><span class="num" aria-hidden="true">03</span><div><h2 id="step3">Invite Cobalt Coast Digital</h2><p>No passwords or payment information needed.</p></div></div>
+<p>Choose your business account in the Cloudflare dashboard. You remain the account owner.</p>
+<ol><li>Open <strong>Manage Account → Members</strong> (or search for Members).</li><li>Click <strong>Invite members</strong>.</li><li>Enter <strong>collin@cobaltcoastdigital.com</strong>.</li></ol>
+<figure class="guide"><a href="https://developers.cloudflare.com/changelog/post/2025-10-30-member-management-improvements/" target="_blank" rel="noopener noreferrer"><img src="https://developers.cloudflare.com/cdn-cgi/image/onerror=redirect,width=3016,height=1424,format=webp/_astro/2025-10-30-member-management-screen.BLc2lx98.png" alt="Cloudflare's official screenshot of the Members overview" loading="lazy" referrerpolicy="no-referrer" data-guide></a><figcaption>Cloudflare Members overview · <a href="https://developers.cloudflare.com/changelog/post/2025-10-30-member-management-improvements/" target="_blank" rel="noopener noreferrer">View official screenshots</a></figcaption></figure>
+<div class="invite"><div><div class="fine">Invitation email</div><strong id="agency-email">collin@cobaltcoastdigital.com</strong></div><button id="copy-email" class="secondary" type="button" hidden>Copy email</button></div>
+<p>Under permission policies, select the access scope and roles specified in your onboarding email. For a new, dedicated website account, we typically request <strong>Workers Platform Admin</strong> for hosting and, when needed, <strong>Domain DNS</strong> for the specific website domain.</p>
+<ol start="4"><li>Choose the requested scope, then select the requested role(s).</li><li>Click <strong>Create policy</strong>; repeat if a separate domain or deployment policy is needed.</li><li>Review and click <strong>Invite members</strong>. You should see the invitation marked Pending until we accept.</li></ol>
+<figure class="guide"><a href="https://developers.cloudflare.com/changelog/post/2025-10-30-member-management-improvements/" target="_blank" rel="noopener noreferrer"><img src="https://developers.cloudflare.com/cdn-cgi/image/onerror=redirect,width=800,height=435,format=webp/_astro/2025-10-30-invite-experience.B7F3VQ_y.gif" alt="Cloudflare's official walkthrough of inviting a member and creating a permission policy" loading="lazy" referrerpolicy="no-referrer" data-guide></a><figcaption>Cloudflare invitation walkthrough · <a href="https://developers.cloudflare.com/changelog/post/2025-10-30-member-management-improvements/" target="_blank" rel="noopener noreferrer">Open the official visual guide</a></figcaption></figure>
+<div class="visual-steps" aria-label="Invitation sequence"><span>Members</span><b aria-hidden="true">→</b><span>Invite members</span><b aria-hidden="true">→</b><span>Create policy</span><b aria-hidden="true">→</b><span>Send invitation</span></div>
+<div class="note">If your account already manages other websites, or the requested role is unavailable, pause and reply to us. We'll confirm the minimum access needed. Do not choose Super Administrator.</div>
+<div class="button-row"><a class="primary" href="https://dash.cloudflare.com/" target="_blank" rel="noopener noreferrer">Open Cloudflare dashboard ↗</a><a class="subtle" href="https://developers.cloudflare.com/fundamentals/manage-members/manage/" target="_blank" rel="noopener noreferrer">Official invitation guide</a></div>
+<label class="check"><input type="checkbox" data-step="access"> I've sent the Cloudflare invitation.</label>
+</section>
+<section class="card" aria-labelledby="step4">
+<div class="step-head"><span class="num" aria-hidden="true">04</span><div><h2 id="step4">Send us a quick confirmation</h2><p>Once the steps above are done, you're ready for our team.</p></div></div>
+<p>Reply to the original Cobalt Coast Digital email and confirm you've sent the Cloudflare invitation. Include your domain name, domain provider, and any current business email service. Let us know if you have an existing website or if any step was unclear.</p>
+<div class="button-row"><button class="secondary" id="copy-reply" type="button">Copy confirmation message</button></div>
+<p id="copy-status" class="status" role="status" aria-live="polite"></p>
+<label class="check"><input type="checkbox" data-step="confirm"> I've replied to Cobalt Coast Digital.</label>
+</section>
+<section class="card" aria-labelledby="questions"><h2 id="questions" style="font-size:21px;letter-spacing:-.02em;margin:0 0 10px">Common questions</h2>
+<details><summary>Will I need to pay for hosting?</summary><p>Many standard business websites can run on Cloudflare's Free plan. Domain registration and any optional paid services are separate. We'll discuss additional third-party costs before enabling paid services.</p></details>
+<details><summary>Do I need GitHub or a database account?</summary><p>No additional accounts are needed for this initial setup unless we specifically request them. We'll configure your project's deployment and any required database after receiving access.</p></details>
+<details><summary>What if I don't purchase ongoing maintenance?</summary><p>Your accounts stay under your control. At handoff, we'll provide project-specific instructions and remove or reduce our access as agreed. Future changes or support outside your project scope can be arranged separately.</p></details>
+<details><summary>Do I need to share my login or verification codes?</summary><p>No. Please never send passwords, recovery codes, API keys, payment information or two-factor authentication codes through email or this page.</p></details>
+</section>
+</div>
+<aside class="side">
+<section class="card" aria-labelledby="progress"><h2 id="progress">Your progress</h2><div class="progress-label"><span id="count" aria-live="polite">0 of 4 complete</span><span id="percentage">0%</span></div><div class="progress-track" role="progressbar" aria-label="Onboarding checklist" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0"><div class="progress-fill"></div></div><p id="progress-message">Work through the steps at your own pace. This checklist is just for you.</p><button class="secondary" id="reset" type="button">Reset checklist</button><p class="fine">Only checklist and provider selections are saved on this device. Prices and domain searches are not saved by this page. Nothing is submitted to us automatically.</p><noscript><p class="fine">Enable JavaScript for checklist progress and copy buttons. All setup instructions remain available.</p></noscript></section>
+<section class="card ownership"><h2>Always yours.</h2><ul><li>Your domain remains in your name.</li><li>Your hosting account stays under your control.</li><li>You can review and remove our access.</li></ul></section>
+<section class="card help"><h2>Need a hand?</h2><p>Reply to your original onboarding email. Tell us which step you're on, and we'll help you finish it.</p></section>
+</aside>
+</main>
+<footer><div class="shell"><span>© <span id="year">2026</span> Cobalt Coast Digital</span><span>Never share your password or verification codes.</span></div></footer>
+<script>
+'use strict';
+// AGENCY CONFIG: optionally enter the verified business email used to accept delegated access.
+// Leave empty to direct clients to the address in their original onboarding email.
+const AGENCY_EMAIL = 'collin@cobaltcoastdigital.com';
+const key='cobalt-client-onboarding-v2';
+const checks=[...document.querySelectorAll('[data-step]')], radios=[...document.querySelectorAll('[name="domain"]')], ownership=[...document.querySelectorAll('[name="ownership"]')];
+const $=s=>document.querySelector(s);
+let saved={};
+try { saved=JSON.parse(localStorage.getItem(key)||'{}')||{}; } catch {}
+checks.forEach(c=>c.checked=saved[c.dataset.step]===true);
+radios.forEach(r=>r.checked=r.value===saved.domainChoice);
+ownership.forEach(r=>r.checked=r.value===saved.ownership);
+function choice(){return radios.find(r=>r.checked)?.value||''}
+function render(){
+  const selected=choice(), own=ownership.find(r=>r.checked)?.value||'';
+  document.querySelectorAll('[data-ownership]').forEach(p=>p.hidden=p.dataset.ownership!==own);
+  $('#provider-section').hidden=!own;
+  document.querySelectorAll('[data-domain]').forEach(p=>p.hidden=p.dataset.domain!==selected);
+  const n=checks.filter(c=>c.checked).length;
+  $('#count').textContent=n+' of '+checks.length+' complete';
+  $('#percentage').textContent=Math.round(n/checks.length*100)+'%';
+  $('.progress-fill').style.width=(n/checks.length*100)+'%';
+  $('.progress-track').setAttribute('aria-valuenow',String(n));
+  $('#progress-message').textContent=n===checks.length?'All checklist items marked complete. We will verify access and coordinate your launch.':'Work through the steps at your own pace. This checklist is just for you.';
+  try {localStorage.setItem(key,JSON.stringify({...Object.fromEntries(checks.map(c=>[c.dataset.step,c.checked])),domainChoice:selected,ownership:own}));}catch{}
+}
+checks.forEach(c=>c.addEventListener('change',render));
+radios.forEach(r=>r.addEventListener('change',()=>{checks.find(c=>c.dataset.step==='domain').checked=false;render()}));
+ownership.forEach(r=>r.addEventListener('change',()=>{radios.forEach(x=>x.checked=false);checks.find(c=>c.dataset.step==='domain').checked=false;render()}));
+$('#reset').addEventListener('click',()=>{checks.forEach(c=>c.checked=false);radios.forEach(r=>r.checked=false);ownership.forEach(r=>r.checked=false);$('#domain-search').reset();$('#registrar-results').hidden=true;$('#domain-error').textContent='';clearPrices();render();});
+async function copy(text,button){
+ try{if(!navigator.clipboard?.writeText)throw new Error('Clipboard unavailable');await navigator.clipboard.writeText(text);button.textContent='Copied!';$('#copy-status').textContent='Copied to your clipboard.';}
+ catch{button.parentElement.nextElementSibling?.matches('textarea[data-copy-fallback]')&&(button.parentElement.nextElementSibling.remove());const field=document.createElement('textarea');field.dataset.copyFallback='true';field.value=text;field.setAttribute('aria-label','Copy this text manually');field.style.cssText='width:100%;min-height:100px;margin-top:8px';button.parentElement.after(field);field.focus();field.select();$('#copy-status').textContent='Select and copy the text shown.';}
+}
+if(AGENCY_EMAIL){$('#agency-email').textContent=AGENCY_EMAIL;$('#copy-email').hidden=false;$('#copy-email').addEventListener('click',()=>copy(AGENCY_EMAIL,$('#copy-email')));}
+$('#copy-reply').addEventListener('click',()=>copy('Hi Cobalt Coast Digital,\n\nHere is my website setup update:\nCloudflare invitation: [sent / need help]\nDomain: [your domain or not registered]\nDomain provider: [provider or unsure]\nRegistrar invitation: [sent / not needed / need help]\nExisting website: [yes / no]\nBusiness email provider: [provider / none / unsure]\nQuestions: [if any]\n\nThank you!',$('#copy-reply')));
+document.querySelectorAll('[data-guide]').forEach(img=>{const hide=()=>{img.hidden=true;};img.addEventListener('error',hide);if(img.complete&&!img.naturalWidth)hide();});
+const priceInputs=[...document.querySelectorAll('[data-price]')];
+const money=x=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'}).format(x);
+function clearPrices(){priceInputs.forEach(i=>i.value='');comparePrices();}
+function comparePrices(){
+ const totals=[];
+ for(const [id,name] of [['gd','GoDaddy'],['nc','Namecheap'],['sq','Squarespace']]){
+  const a=$('[data-price="'+id+'-first"]'),b=$('[data-price="'+id+'-renew"]'),o=$('[data-total="'+id+'"]');
+  const av=a.valueAsNumber,bv=b.valueAsNumber;
+  if(a.value&&b.value&&a.validity.valid&&b.validity.valid&&Number.isFinite(av)&&Number.isFinite(bv)&&av>=0&&bv>=0){
+   const total=av+bv*2;totals.push({name,total});o.textContent='3-year estimate: '+money(total);
+  }else{o.textContent='Enter both prices to compare.';}
+ }
+ totals.sort((a,b)=>a.total-b.total);
+ $('#best-price').textContent=totals.length===3?'Lowest entered 3-year estimate: '+totals.filter(t=>Math.abs(t.total-totals[0].total)<.005).map(t=>t.name).join(' / ')+' · '+money(totals[0].total):'';
+}
+priceInputs.forEach(i=>i.addEventListener('input',comparePrices));
+let searched='';
+$('#domain-search').addEventListener('submit',e=>{
+ e.preventDefault();let domain=$('#domain-name').value.trim().toLowerCase();
+ if(!domain.includes('.'))domain+='.com';
+ // ASCII domain names only; never pass arbitrary URLs, credentials or paths to registrars.
+ if(domain.length>253||!domain.split('.').every(x=>/^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/.test(x))||!/(?:\.[a-z]{2,63}|\.xn--[a-z0-9-]{2,59})$/.test(domain)){
+  $('#domain-error').textContent='Enter a domain like yourbusiness.com (no https://, spaces or paths).';$('#registrar-results').hidden=true;return;
+ }
+ searched=domain;$('#domain-error').textContent='';$('#searched-domain').textContent=domain;
+ const encoded=encodeURIComponent(domain);
+ $('#gd-search').href='https://www.godaddy.com/domainsearch/find?domainToCheck='+encoded;
+ $('#nc-search').href='https://www.namecheap.com/domains/registration/results/?domain='+encoded;
+ $('#sq-search').href='https://domains.squarespace.com/domain-search?query='+encoded;
+ clearPrices();$('#registrar-results').hidden=false;
+});
+$('#copy-domain').addEventListener('click',()=>copy(searched,$('#copy-domain')));
+$('#year').textContent=new Date().getFullYear();
+render();
+</script>
+</body>
+</html>
